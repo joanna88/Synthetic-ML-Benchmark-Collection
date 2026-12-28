@@ -1,0 +1,2 @@
+# Checksums of published data depend on exact bytes.
+*.csv -text

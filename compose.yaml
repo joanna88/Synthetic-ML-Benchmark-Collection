@@ -1,0 +1,26 @@
+# The repository is mounted into the container, so results appear in the working copy.
+x-app: &app
+  build: .
+  image: synthetic-ml-benchmark-collection
+  user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+  volumes:
+    - .:/app
+
+services:
+  notebook:
+    <<: *app
+    command: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser
+    ports:
+      - "127.0.0.1:8888:8888"
+
+  # The tools profile keeps these out of a plain "docker compose up".
+  generate:
+    <<: *app
+    profiles: [tools]
+    working_dir: /app/datasets/education_ai/EDU-001_ai_student_performance
+    entrypoint: ["python", "-m", "generator"]
+
+  test:
+    <<: *app
+    profiles: [tools]
+    command: sh -c "ruff check --no-cache . && ruff format --no-cache --check . && pytest -p no:cacheprovider"

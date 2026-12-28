@@ -48,12 +48,12 @@ The dataset is meant for learning and for comparing methods:
 |---|---|
 | `train.csv` | 16,000 students, all columns including the target |
 | `test.csv` | 4,000 other students, same columns including the target |
-| `data_dictionary.md` | Units, ranges, categories and missing share of every column |
-| `LICENSE` | License text |
 
 ## Feature descriptions
 
-Features describe the student up to mid-term. `data_dictionary.md` has the full details.
+Features describe the student up to mid-term. The
+[data dictionary](https://github.com/joanna88/Synthetic-ML-Benchmark-Collection/blob/main/datasets/education_ai/EDU-001_ai_student_performance/data_dictionary.md)
+has the full details.
 
 **Academic background**
 

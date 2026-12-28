@@ -370,14 +370,6 @@
           }
         ]
       }
-    },
-    {
-      "path": "data_dictionary.md",
-      "description": "Units, ranges, categories and missing share of every column."
-    },
-    {
-      "path": "LICENSE",
-      "description": "MIT License text."
     }
   ]
 }

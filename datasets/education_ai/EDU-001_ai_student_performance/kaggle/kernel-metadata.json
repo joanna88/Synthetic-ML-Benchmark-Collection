@@ -1,0 +1,15 @@
+{
+  "id": "xjoannax88/ai-usage-and-student-gpa-eda-and-baseline",
+  "title": "AI Usage and Student GPA: EDA and Baseline",
+  "code_file": "../notebooks/exploratory_data_analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["xjoannax88/edu-001-ai-usage-student-academic-performance"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

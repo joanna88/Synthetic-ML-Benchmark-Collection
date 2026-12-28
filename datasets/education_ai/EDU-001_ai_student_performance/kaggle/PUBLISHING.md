@@ -15,9 +15,9 @@ From the repository root, with the Kaggle username that will own the dataset:
 python -m shared.kaggle datasets/education_ai/EDU-001_ai_student_performance --owner <username>
 ```
 
-This writes `build/kaggle/edu-001-ai-usage-student-academic-performance/` with `train.csv`, `test.csv`,
-`data_dictionary.md`, `LICENSE` and the completed `dataset-metadata.json`. The dataset README becomes
-the description. Generator code, tests and notebooks are not included.
+This writes `build/kaggle/edu-001-ai-usage-student-academic-performance/` with `train.csv`, `test.csv`
+and the completed `dataset-metadata.json`. The dataset README becomes the description, which links to the
+license and the data dictionary. Generator code, tests and notebooks are not included.
 
 ## Publish
 
@@ -34,9 +34,15 @@ For a later version, use `kaggle datasets version` with the same `-p` and a mess
 
 The [analysis notebook](../notebooks/exploratory_data_analysis.ipynb) is published separately:
 
-1. Create a notebook on Kaggle and import the `.ipynb` file.
-2. Add the published dataset as input. The notebook finds the files by the dataset slug.
-3. Run all cells and save a version.
+1. Check the username, title and dataset in [`kernel-metadata.json`](kernel-metadata.json).
+2. Upload and run the notebook. It starts as private:
+
+   ```bash
+   kaggle kernels push -p datasets/education_ai/EDU-001_ai_student_performance/kaggle
+   ```
+
+3. When the run has finished without errors, switch the notebook to public on Kaggle and set `is_private`
+   to `false`, so that later uploads keep it public.
 
 ## Check on Kaggle
 

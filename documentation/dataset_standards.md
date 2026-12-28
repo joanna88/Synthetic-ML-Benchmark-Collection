@@ -21,6 +21,7 @@ The id is a domain prefix and a three-digit number. The prefix is unique to the 
 | `tests/` | Tests described in [quality assurance](quality_assurance.md) |
 | `notebooks/exploratory_data_analysis.ipynb` | Executed report with data quality, exploration and a model baseline; see below |
 | `kaggle/dataset-metadata.json` | Title, subtitle, tags, license, files and columns for Kaggle |
+| `kaggle/dataset-cover-image.png` | Cover image for Kaggle and the dataset README |
 | `kaggle/PUBLISHING.md` | Publication checklist |
 | `README.md` | Public description, also used on Kaggle; see below |
 | `data_dictionary.md` | Every column: type, range or values, missing share, meaning |

@@ -85,7 +85,7 @@ def dataset(tmp_path):
     (folder / "data").mkdir(parents=True)
     (folder / "kaggle").mkdir()
     (folder / "data" / "train.csv").write_text("a,b\n1,2\n")
-    (folder / "README.md").write_text("# Title\n\nDescription.\n")
+    (folder / "README.md").write_text("# Title\n\n![Cover](kaggle/cover.png)\n\nDescription.\n")
     return folder
 
 

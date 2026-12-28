@@ -77,9 +77,11 @@ def build_package(dataset_dir: Path, owner: str, output_dir: Path) -> Path:
     source = dataset_dir / "kaggle" / METADATA_NAME
     metadata = json.loads(source.read_text(encoding="utf-8"))
     metadata["id"] = metadata["id"].replace(OWNER_PLACEHOLDER, owner)
-    # Kaggle shows the title separately, so the README heading is dropped.
+    # Kaggle shows the title and cover separately and cannot resolve repository paths,
+    # so the README heading and local images are dropped.
     readme = (dataset_dir / "README.md").read_text(encoding="utf-8")
-    metadata["description"] = readme.partition("\n")[2].strip()
+    description = re.sub(r"!\[[^\]]*\]\((?!https?://)[^)]*\)\n*", "", readme.partition("\n")[2])
+    metadata["description"] = description.strip()
 
     package = output_dir / metadata["id"].partition("/")[2]
     shutil.rmtree(package, ignore_errors=True)

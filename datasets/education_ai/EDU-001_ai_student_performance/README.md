@@ -1,5 +1,7 @@
 # AI Usage & Student Academic Performance
 
+![Cover image: AI Usage & Student Academic Performance, 20,000 synthetic students](kaggle/dataset-cover-image.png)
+
 Synthetic data on 20,000 university students: how they use AI, how they study, and the final grade
 point average (GPA) they reach. Dataset EDU-001 of the
 [Synthetic ML Benchmark Collection](https://github.com/joanna88/Synthetic-ML-Benchmark-Collection).

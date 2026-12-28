@@ -52,7 +52,9 @@ def test_readme_class_shares(data):
 def test_kaggle_package(tmp_path):
     package = build_package(DATASET_DIR, "owner", tmp_path)
     names = {path.name for path in package.iterdir()}
-    assert names == {"train.csv", "test.csv", "dataset-metadata.json"}
+    assert names == {
+        "train.csv", "test.csv", "data_dictionary.md", "LICENSE", "dataset-metadata.json",
+    }  # fmt: skip
     metadata = json.loads((package / "dataset-metadata.json").read_text(encoding="utf-8"))
     assert README.startswith(f"# {metadata['title']}\n")
     # Relative links would break outside the repository.

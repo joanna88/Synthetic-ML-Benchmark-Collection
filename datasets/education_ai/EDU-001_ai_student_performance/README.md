@@ -48,6 +48,8 @@ The dataset is meant for learning and for comparing methods:
 |---|---|
 | `train.csv` | 16,000 students, all columns including the target |
 | `test.csv` | 4,000 other students, same columns including the target |
+| `data_dictionary.md` | Units, ranges, categories and missing share of every column |
+| `LICENSE` | License text |
 
 ## Feature descriptions
 

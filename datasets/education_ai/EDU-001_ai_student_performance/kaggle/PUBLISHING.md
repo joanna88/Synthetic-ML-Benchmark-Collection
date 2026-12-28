@@ -15,9 +15,9 @@ From the repository root, with the Kaggle username that will own the dataset:
 python -m shared.kaggle datasets/education_ai/EDU-001_ai_student_performance --owner <username>
 ```
 
-This writes `build/kaggle/edu-001-ai-usage-student-academic-performance/` with `train.csv`, `test.csv`
-and the completed `dataset-metadata.json`. The dataset README becomes the description, which links to the
-license and the data dictionary. Generator code, tests and notebooks are not included.
+This writes `build/kaggle/edu-001-ai-usage-student-academic-performance/` with `train.csv`, `test.csv`,
+`data_dictionary.md`, `LICENSE` and the completed `dataset-metadata.json`. The dataset README becomes
+the description. Generator code, tests and notebooks are not included.
 
 ## Publish
 

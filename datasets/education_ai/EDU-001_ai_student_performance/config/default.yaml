@@ -1,0 +1,45 @@
+# EDU-001 default configuration. The published train.csv and test.csv use exactly
+# these values. Structural parameters (disciplines, trait correlations, regression
+# weights) live next to the code that uses them in generator/.
+
+seed: 42
+n_students: 20000
+
+split:
+  test_fraction: 0.20
+  n_strata: 10          # target bins used for stratification
+
+# Strength of each AI mechanism (see generator/ai_effects.py). Set one to 0 to
+# switch it off, e.g. to build a counterfactual dataset.
+ai_effects:
+  tutoring_benefit: 0.38   # learning-oriented use raises knowledge
+  shortcut_cost: 0.65      # unverified answer generation lowers knowledge
+  productivity_gain: 0.20  # time savings, only for disciplined students
+  dependency_cost: 0.90    # loss of independent skill above the threshold
+  coursework_lift: 0.75    # generated answers raise assignment marks
+
+missing:
+  scale: 1.0            # multiplies every rate below; 0 leaves only structural blanks
+  # Missing completely at random.
+  random:
+    learning_style: 0.05
+    assignment_completion_time: 0.05
+    ai_dependency_score: 0.03
+    ai_output_verification_rate: 0.04
+  # Higher in study year 1 (missing at random).
+  first_year:
+    prior_gpa: {base: 0.015, first_year: 0.07}
+    project_score: {base: 0.03, first_year: 0.08}
+  # Rises by up to `extra` as learning_engagement falls (missing at random).
+  low_engagement:
+    attendance_rate: {base: 0.01, extra: 0.03}
+    independent_study_hours: {base: 0.02, extra: 0.07}
+    motivation_score: {base: 0.02, extra: 0.06}
+    sleep_hours: {base: 0.03, extra: 0.10}
+    self_confidence: {base: 0.02, extra: 0.06}
+    academic_satisfaction: {base: 0.03, extra: 0.11}
+    perceived_learning_effectiveness: {base: 0.03, extra: 0.08}
+  # Higher when the unreported value itself is high (missing not at random).
+  high_value:
+    stress_level: {base: 0.03, high: 0.11, threshold: 4}
+    daily_ai_usage_minutes: {base: 0.03, high: 0.12, threshold: 120}

@@ -14,7 +14,7 @@ read by pandas as floats.
 
 | Column | Type | Range or values | Missing | Description |
 |---|---|---|---|---|
-| `student_id` | text | `EDU001-000001` … | 0% | Unique id with no meaning. Do not use as a feature. |
+| `student_id` | text | `EDU001-000001` … | 0% | Unique student identifier. |
 | `age` | integer | 17–60 years | 0% | Age in years. About 12% are mature students. |
 | `study_field` | categorical | `computer_science`, `engineering`, `business`, `health_sciences`, `natural_sciences`, `social_sciences`, `humanities`, `arts_design` | 0% | Academic discipline. |
 | `study_year` | ordinal integer | 1–5 | 0% | Current year of study. |

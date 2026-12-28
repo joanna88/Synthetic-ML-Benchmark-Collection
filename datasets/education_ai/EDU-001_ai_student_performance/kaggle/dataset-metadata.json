@@ -22,172 +22,172 @@
         "fields": [
           {
             "name": "student_id",
-            "description": "Unique id with no meaning. Do not use as a feature.",
+            "description": "Unique student identifier",
             "type": "string"
           },
           {
             "name": "age",
-            "description": "Age in years. About 12% are mature students. (17–60 years)",
+            "description": "Age in years",
             "type": "integer"
           },
           {
             "name": "study_field",
-            "description": "Academic discipline.",
+            "description": "Academic discipline",
             "type": "string"
           },
           {
             "name": "study_year",
-            "description": "Current year of study. (1–5)",
+            "description": "Current year of study (1–5)",
             "type": "integer"
           },
           {
             "name": "prior_gpa",
-            "description": "GPA before the current year. (0–4)",
+            "description": "GPA before the current year (0–4)",
             "type": "numeric"
           },
           {
             "name": "academic_experience",
-            "description": "Overall experience with academic study. Rises with study year and mature entry.",
+            "description": "Overall experience with academic study",
             "type": "string"
           },
           {
             "name": "learning_style",
-            "description": "Stated preference. Has no effect on any outcome.",
+            "description": "Preferred learning style",
             "type": "string"
           },
           {
             "name": "ai_tool_preference",
-            "description": "Type of AI tool used most.",
+            "description": "Type of AI tool used most",
             "type": "string"
           },
           {
             "name": "ai_usage_frequency",
-            "description": "How often AI is used. never marks non-users in every AI column.",
+            "description": "How often the student uses AI",
             "type": "string"
           },
           {
             "name": "daily_ai_usage_minutes",
-            "description": "Self-reported average minutes per day for any purpose, rounded to 5. 0 for non-users. (0–300)",
+            "description": "Self-reported average AI use per day, in minutes",
             "type": "integer"
           },
           {
             "name": "ai_use_case",
-            "description": "The task AI is used for most.",
+            "description": "Task AI is used for most",
             "type": "string"
           },
           {
             "name": "ai_dependency_score",
-            "description": "Reliance on AI to complete work. 0 for non-users. (0–100)",
+            "description": "Reliance on AI to complete work (0–100)",
             "type": "numeric"
           },
           {
             "name": "ai_output_verification_rate",
-            "description": "Share of AI output the student checks. Always blank for non-users (15.4% of rows). (0–100%)",
+            "description": "Share of AI output the student checks, in percent (0–100); blank for non-users",
             "type": "numeric"
           },
           {
             "name": "ai_usage_purpose",
-            "description": "The strategy behind AI use: the largest part of the student's mix.",
+            "description": "Main strategy behind AI use",
             "type": "string"
           },
           {
             "name": "weekly_study_hours",
-            "description": "Self-reported study time per week outside class, rounded to 0.5. (1–70 hours)",
+            "description": "Self-reported study time per week outside class, in hours",
             "type": "numeric"
           },
           {
             "name": "independent_study_hours",
-            "description": "Part of weekly_study_hours spent without AI or an instructor. Never larger than the total. (0–70 hours)",
+            "description": "Weekly study time without AI or an instructor, in hours",
             "type": "numeric"
           },
           {
             "name": "study_consistency",
-            "description": "Regularity of study. Higher is more regular. (0–100)",
+            "description": "Regularity of study (0–100)",
             "type": "numeric"
           },
           {
             "name": "assignment_completion_time",
-            "description": "Average time to complete one assignment. (0.5–40 hours)",
+            "description": "Average time to complete one assignment, in hours",
             "type": "numeric"
           },
           {
             "name": "procrastination_score",
-            "description": "Higher means more procrastination. (1–10)",
+            "description": "Level of procrastination (1–10)",
             "type": "numeric"
           },
           {
             "name": "attendance_rate",
-            "description": "Share of classes attended. (0–100%)",
+            "description": "Share of classes attended, in percent (0–100)",
             "type": "numeric"
           },
           {
             "name": "learning_engagement",
-            "description": "Active participation in learning. (0–100)",
+            "description": "Active participation in learning (0–100)",
             "type": "numeric"
           },
           {
             "name": "assignment_score",
-            "description": "Average assignment mark. Raised by AI-generated answers. (0–100)",
+            "description": "Average assignment mark (0–100)",
             "type": "numeric"
           },
           {
             "name": "exam_score",
-            "description": "Mid-term exam mark, taken without AI. Lowered by strong AI dependency. (0–100)",
+            "description": "Mid-term exam mark (0–100)",
             "type": "numeric"
           },
           {
             "name": "project_score",
-            "description": "Project mark. Partly raised by AI-generated answers. (0–100)",
+            "description": "Project mark (0–100)",
             "type": "numeric"
           },
           {
             "name": "critical_thinking_score",
-            "description": "Assessment of critical thinking. (0–100)",
+            "description": "Assessment of critical thinking (0–100)",
             "type": "numeric"
           },
           {
             "name": "problem_solving_score",
-            "description": "Assessment of independent problem solving. (0–100)",
+            "description": "Assessment of independent problem solving (0–100)",
             "type": "numeric"
           },
           {
             "name": "academic_progress",
-            "description": "Progress through the year's learning goals at mid-term. (0–100)",
+            "description": "Progress through the year's learning goals at mid-term (0–100)",
             "type": "numeric"
           },
           {
             "name": "motivation_score",
-            "description": "Self-reported motivation. (1–10)",
+            "description": "Self-reported motivation (1–10)",
             "type": "numeric"
           },
           {
             "name": "stress_level",
-            "description": "Self-reported stress. Blank more often when high. (1 (very low) – 5 (very high))",
+            "description": "Self-reported stress (1 = very low, 5 = very high)",
             "type": "integer"
           },
           {
             "name": "sleep_hours",
-            "description": "Average sleep per night. (3–11 hours)",
+            "description": "Average sleep per night, in hours",
             "type": "numeric"
           },
           {
             "name": "academic_satisfaction",
-            "description": "Satisfaction with studies. (1 (very low) – 5 (very high))",
+            "description": "Satisfaction with studies (1 = very low, 5 = very high)",
             "type": "integer"
           },
           {
             "name": "self_confidence",
-            "description": "Confidence in own academic ability. (1–10)",
+            "description": "Confidence in own academic ability (1–10)",
             "type": "numeric"
           },
           {
             "name": "perceived_learning_effectiveness",
-            "description": "How well the student thinks they are learning. Raised by AI-generated answers beyond actual learning. (1–10)",
+            "description": "How well the student thinks they are learning (1–10)",
             "type": "numeric"
           },
           {
             "name": "final_gpa",
-            "description": "End-of-year grade point average. (0–4)",
+            "description": "End-of-year grade point average (0–4)",
             "type": "numeric"
           }
         ]
@@ -200,172 +200,172 @@
         "fields": [
           {
             "name": "student_id",
-            "description": "Unique id with no meaning. Do not use as a feature.",
+            "description": "Unique student identifier",
             "type": "string"
           },
           {
             "name": "age",
-            "description": "Age in years. About 12% are mature students. (17–60 years)",
+            "description": "Age in years",
             "type": "integer"
           },
           {
             "name": "study_field",
-            "description": "Academic discipline.",
+            "description": "Academic discipline",
             "type": "string"
           },
           {
             "name": "study_year",
-            "description": "Current year of study. (1–5)",
+            "description": "Current year of study (1–5)",
             "type": "integer"
           },
           {
             "name": "prior_gpa",
-            "description": "GPA before the current year. (0–4)",
+            "description": "GPA before the current year (0–4)",
             "type": "numeric"
           },
           {
             "name": "academic_experience",
-            "description": "Overall experience with academic study. Rises with study year and mature entry.",
+            "description": "Overall experience with academic study",
             "type": "string"
           },
           {
             "name": "learning_style",
-            "description": "Stated preference. Has no effect on any outcome.",
+            "description": "Preferred learning style",
             "type": "string"
           },
           {
             "name": "ai_tool_preference",
-            "description": "Type of AI tool used most.",
+            "description": "Type of AI tool used most",
             "type": "string"
           },
           {
             "name": "ai_usage_frequency",
-            "description": "How often AI is used. never marks non-users in every AI column.",
+            "description": "How often the student uses AI",
             "type": "string"
           },
           {
             "name": "daily_ai_usage_minutes",
-            "description": "Self-reported average minutes per day for any purpose, rounded to 5. 0 for non-users. (0–300)",
+            "description": "Self-reported average AI use per day, in minutes",
             "type": "integer"
           },
           {
             "name": "ai_use_case",
-            "description": "The task AI is used for most.",
+            "description": "Task AI is used for most",
             "type": "string"
           },
           {
             "name": "ai_dependency_score",
-            "description": "Reliance on AI to complete work. 0 for non-users. (0–100)",
+            "description": "Reliance on AI to complete work (0–100)",
             "type": "numeric"
           },
           {
             "name": "ai_output_verification_rate",
-            "description": "Share of AI output the student checks. Always blank for non-users (15.4% of rows). (0–100%)",
+            "description": "Share of AI output the student checks, in percent (0–100); blank for non-users",
             "type": "numeric"
           },
           {
             "name": "ai_usage_purpose",
-            "description": "The strategy behind AI use: the largest part of the student's mix.",
+            "description": "Main strategy behind AI use",
             "type": "string"
           },
           {
             "name": "weekly_study_hours",
-            "description": "Self-reported study time per week outside class, rounded to 0.5. (1–70 hours)",
+            "description": "Self-reported study time per week outside class, in hours",
             "type": "numeric"
           },
           {
             "name": "independent_study_hours",
-            "description": "Part of weekly_study_hours spent without AI or an instructor. Never larger than the total. (0–70 hours)",
+            "description": "Weekly study time without AI or an instructor, in hours",
             "type": "numeric"
           },
           {
             "name": "study_consistency",
-            "description": "Regularity of study. Higher is more regular. (0–100)",
+            "description": "Regularity of study (0–100)",
             "type": "numeric"
           },
           {
             "name": "assignment_completion_time",
-            "description": "Average time to complete one assignment. (0.5–40 hours)",
+            "description": "Average time to complete one assignment, in hours",
             "type": "numeric"
           },
           {
             "name": "procrastination_score",
-            "description": "Higher means more procrastination. (1–10)",
+            "description": "Level of procrastination (1–10)",
             "type": "numeric"
           },
           {
             "name": "attendance_rate",
-            "description": "Share of classes attended. (0–100%)",
+            "description": "Share of classes attended, in percent (0–100)",
             "type": "numeric"
           },
           {
             "name": "learning_engagement",
-            "description": "Active participation in learning. (0–100)",
+            "description": "Active participation in learning (0–100)",
             "type": "numeric"
           },
           {
             "name": "assignment_score",
-            "description": "Average assignment mark. Raised by AI-generated answers. (0–100)",
+            "description": "Average assignment mark (0–100)",
             "type": "numeric"
           },
           {
             "name": "exam_score",
-            "description": "Mid-term exam mark, taken without AI. Lowered by strong AI dependency. (0–100)",
+            "description": "Mid-term exam mark (0–100)",
             "type": "numeric"
           },
           {
             "name": "project_score",
-            "description": "Project mark. Partly raised by AI-generated answers. (0–100)",
+            "description": "Project mark (0–100)",
             "type": "numeric"
           },
           {
             "name": "critical_thinking_score",
-            "description": "Assessment of critical thinking. (0–100)",
+            "description": "Assessment of critical thinking (0–100)",
             "type": "numeric"
           },
           {
             "name": "problem_solving_score",
-            "description": "Assessment of independent problem solving. (0–100)",
+            "description": "Assessment of independent problem solving (0–100)",
             "type": "numeric"
           },
           {
             "name": "academic_progress",
-            "description": "Progress through the year's learning goals at mid-term. (0–100)",
+            "description": "Progress through the year's learning goals at mid-term (0–100)",
             "type": "numeric"
           },
           {
             "name": "motivation_score",
-            "description": "Self-reported motivation. (1–10)",
+            "description": "Self-reported motivation (1–10)",
             "type": "numeric"
           },
           {
             "name": "stress_level",
-            "description": "Self-reported stress. Blank more often when high. (1 (very low) – 5 (very high))",
+            "description": "Self-reported stress (1 = very low, 5 = very high)",
             "type": "integer"
           },
           {
             "name": "sleep_hours",
-            "description": "Average sleep per night. (3–11 hours)",
+            "description": "Average sleep per night, in hours",
             "type": "numeric"
           },
           {
             "name": "academic_satisfaction",
-            "description": "Satisfaction with studies. (1 (very low) – 5 (very high))",
+            "description": "Satisfaction with studies (1 = very low, 5 = very high)",
             "type": "integer"
           },
           {
             "name": "self_confidence",
-            "description": "Confidence in own academic ability. (1–10)",
+            "description": "Confidence in own academic ability (1–10)",
             "type": "numeric"
           },
           {
             "name": "perceived_learning_effectiveness",
-            "description": "How well the student thinks they are learning. Raised by AI-generated answers beyond actual learning. (1–10)",
+            "description": "How well the student thinks they are learning (1–10)",
             "type": "numeric"
           },
           {
             "name": "final_gpa",
-            "description": "End-of-year grade point average. (0–4)",
+            "description": "End-of-year grade point average (0–4)",
             "type": "numeric"
           }
         ]

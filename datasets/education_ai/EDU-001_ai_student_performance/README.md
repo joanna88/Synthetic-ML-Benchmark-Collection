@@ -259,7 +259,7 @@ With the versions pinned in `requirements.txt`, these files were reproduced exac
 ```bibtex
 @misc{synthetic_ml_benchmark_edu001,
   title  = {AI Usage \& Student Academic Performance (EDU-001)},
-  author = {Joanna Zarnecka}},
+  author = {Joanna Zarnecka},
   year   = {2026},
   url    = {https://github.com/joanna88/Synthetic-ML-Benchmark-Collection},
   note   = {Synthetic ML Benchmark Collection}

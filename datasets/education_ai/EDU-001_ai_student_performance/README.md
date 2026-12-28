@@ -277,3 +277,5 @@ data and the code that generates it.
 
 Generator, tests, analysis notebook and baseline notebooks:
 [github.com/joanna88/Synthetic-ML-Benchmark-Collection](https://github.com/joanna88/Synthetic-ML-Benchmark-Collection)
+
+The analysis notebook with its results is also [on Kaggle](https://www.kaggle.com/code/xjoannax88/ai-usage-and-student-gpa-eda-and-baseline).

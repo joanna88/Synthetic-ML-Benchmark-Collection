@@ -18,7 +18,7 @@ error, missing values and imbalanced classes.
 
 | ID | Dataset | Domain | Records | Target | Tasks | Kaggle |
 |---|---|---|---|---|---|---|
-| EDU-001 | [AI Usage & Student Academic Performance](datasets/education_ai/EDU-001_ai_student_performance/README.md) | Education & AI | 20,000 | `final_gpa` | regression, classification, clustering | not yet published |
+| EDU-001 | [AI Usage & Student Academic Performance](datasets/education_ai/EDU-001_ai_student_performance/README.md) | Education & AI | 20,000 | `final_gpa` | regression, classification, clustering | [dataset](https://www.kaggle.com/datasets/xjoannax88/edu-001-ai-usage-student-academic-performance), [notebook](https://www.kaggle.com/code/xjoannax88/ai-usage-and-student-gpa-eda-and-baseline) |
 
 ## Use a dataset
 
